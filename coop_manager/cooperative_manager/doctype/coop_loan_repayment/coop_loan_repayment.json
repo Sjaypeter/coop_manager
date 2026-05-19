@@ -1,0 +1,113 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2026-05-19 16:13:56.334116",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "member",
+  "member_name",
+  "payment_date",
+  "payment_mode",
+  "amount_paid",
+  "outstanding_before",
+  "outstanding_after",
+  "notes",
+  "loan"
+ ],
+ "fields": [
+  {
+   "description": "Auto-generated ID prefix",
+   "fieldname": "naming_series",
+   "fieldtype": "Data",
+   "label": "Naming series"
+  },
+  {
+   "description": "Linked member",
+   "fieldname": "member",
+   "fieldtype": "Link",
+   "label": "Member",
+   "options": "coop_member"
+  },
+  {
+   "description": "Auto-filled",
+   "fieldname": "member_name",
+   "fieldtype": "Data",
+   "label": "Member name"
+  },
+  {
+   "description": "Date of Repayment",
+   "fieldname": "payment_date",
+   "fieldtype": "Date",
+   "label": "Payment Date"
+  },
+  {
+   "description": "Mode of Payment",
+   "fieldname": "payment_mode",
+   "fieldtype": "Select",
+   "label": "Payment mode",
+   "options": "Cash\nBank Transfer\nMobile Money"
+  },
+  {
+   "description": "Repayment amount",
+   "fieldname": "amount_paid",
+   "fieldtype": "Currency",
+   "label": "Amount paid"
+  },
+  {
+   "description": "Balance after payment",
+   "fieldname": "outstanding_after",
+   "fieldtype": "Currency",
+   "label": "Outstanding After"
+  },
+  {
+   "description": "Balance before payment",
+   "fieldname": "outstanding_before",
+   "fieldtype": "Currency",
+   "label": "Outstanding Before"
+  },
+  {
+   "description": "Freeform notes",
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  },
+  {
+   "description": "Select loan",
+   "fieldname": "loan",
+   "fieldtype": "Link",
+   "label": "Loan",
+   "options": "coop_loan"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-05-19 16:33:10.337819",
+ "modified_by": "Administrator",
+ "module": "Cooperative Manager",
+ "name": "coop_loan_repayment",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

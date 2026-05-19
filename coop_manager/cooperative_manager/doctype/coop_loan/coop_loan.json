@@ -1,0 +1,126 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2026-05-19 16:22:37.890592",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "member",
+  "status",
+  "application_date",
+  "disbursement_date",
+  "loan_amount",
+  "repayment_period_months",
+  "monthly_repayment",
+  "total_repaid",
+  "outstanding_balance",
+  "eligibility_notes",
+  "notes"
+ ],
+ "fields": [
+  {
+   "description": "Auto-generated ID prefix",
+   "fieldname": "naming_series",
+   "fieldtype": "Data",
+   "label": "Naming series"
+  },
+  {
+   "description": "Linked member",
+   "fieldname": "member",
+   "fieldtype": "Link",
+   "label": "Member",
+   "options": "coop_member"
+  },
+  {
+   "description": "Loan status",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Applied\nApproved\nDisbursed\nClosed"
+  },
+  {
+   "description": "Date of application",
+   "fieldname": "application_date",
+   "fieldtype": "Date",
+   "label": "Application Date"
+  },
+  {
+   "description": "Date of disbursement",
+   "fieldname": "disbursement_date",
+   "fieldtype": "Date",
+   "label": "Disbursement date"
+  },
+  {
+   "description": "Principal",
+   "fieldname": "loan_amount",
+   "fieldtype": "Currency",
+   "label": "Loan amount"
+  },
+  {
+   "description": "Duration",
+   "fieldname": "repayment_period_months",
+   "fieldtype": "Int",
+   "label": "Repayment period(Months)"
+  },
+  {
+   "description": "Calculated",
+   "fieldname": "monthly_repayment",
+   "fieldtype": "Currency",
+   "label": "Monthly repayment"
+  },
+  {
+   "description": "Sum of repayments",
+   "fieldname": "total_repaid",
+   "fieldtype": "Currency",
+   "label": "Total repaid"
+  },
+  {
+   "description": "Remaining balance",
+   "fieldname": "outstanding_balance",
+   "fieldtype": "Currency",
+   "label": "Outstanding balance"
+  },
+  {
+   "description": "Remarks",
+   "fieldname": "eligibility_notes",
+   "fieldtype": "Text",
+   "label": "Eligibility notes"
+  },
+  {
+   "description": "Freeform notes",
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-05-19 16:31:43.406232",
+ "modified_by": "Administrator",
+ "module": "Cooperative Manager",
+ "name": "coop_loan",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

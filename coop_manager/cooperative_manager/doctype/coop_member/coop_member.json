@@ -1,0 +1,113 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-05-19 15:31:13.077172",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_financial",
+  "member_id",
+  "date_joined",
+  "notes",
+  "total_contributions",
+  "active_loan_count",
+  "address",
+  "phone",
+  "email_address",
+  "status"
+ ],
+ "fields": [
+  {
+   "description": "Unique Identifier",
+   "fieldname": "member_id",
+   "fieldtype": "Data",
+   "label": "Member ID"
+  },
+  {
+   "description": "Membership start date",
+   "fieldname": "date_joined",
+   "fieldtype": "Date",
+   "label": "Date joined"
+  },
+  {
+   "description": "Freeform notes",
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  },
+  {
+   "description": "Sum of contributions",
+   "fieldname": "total_contributions",
+   "fieldtype": "Currency",
+   "label": "Total Contributions",
+   "precision": "9"
+  },
+  {
+   "description": "Number of loans",
+   "fieldname": "active_loan_count",
+   "fieldtype": "Int",
+   "label": "Active loan count"
+  },
+  {
+   "description": "Contact address",
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address"
+  },
+  {
+   "description": "Phone number",
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "Phone"
+  },
+  {
+   "description": "Email address",
+   "fieldname": "email_address",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "default": "Inactive",
+   "description": "Options:Active/Inactive",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nInactive"
+  },
+  {
+   "description": "New section",
+   "fieldname": "section_financial",
+   "fieldtype": "Section Break",
+   "label": "Financial info"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-05-19 15:57:04.779947",
+ "modified_by": "Administrator",
+ "module": "Cooperative Manager",
+ "name": "coop_member",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
