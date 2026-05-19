@@ -1,0 +1,71 @@
+2026-05-19 12:59:34,411 Worker rq:worker:3fd23a9341f044a4a7b907c944b0d0c6 started with PID 13231, version 1.15.1
+2026-05-19 12:59:34,411 Subscribing to channel rq:pubsub:3fd23a9341f044a4a7b907c944b0d0c6
+2026-05-19 12:59:34,413 *** Listening on home-sjayp-coop-bench:short, home-sjayp-coop-bench:default, home-sjayp-coop-bench:long...
+2026-05-19 12:59:34,413 Cleaning registries for queue: home-sjayp-coop-bench:short
+2026-05-19 12:59:34,416 Cleaning registries for queue: home-sjayp-coop-bench:default
+2026-05-19 12:59:34,418 Cleaning registries for queue: home-sjayp-coop-bench:long
+2026-05-19 13:00:04,709 home-sjayp-coop-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.search.website_search.build_index_for_all_routes', kwargs={}, method=<function build_index_for_all_routes at 0x7f7a6eb774c0>, site='coop.localhost', user='Administrator') (coop.localhost::d4665640-6167-441c-a9aa-e17a1060a6e9)
+Retrieving Routes                   : [=                                       ] 3%Retrieving Routes                   : [==                                      ] 6%Retrieving Routes                   : [===                                     ] 9%Retrieving Routes                   : [=====                                   ] 12%Retrieving Routes                   : [======                                  ] 16%Retrieving Routes                   : [=======                                 ] 19%Retrieving Routes                   : [=========                               ] 22%Retrieving Routes                   : [==========                              ] 25%Retrieving Routes                   : [===========                             ] 29%Retrieving Routes                   : [============                            ] 32%Retrieving Routes                   : [==============                          ] 35%Retrieving Routes                   : [===============                         ] 38%Retrieving Routes                   : [================                        ] 41%Retrieving Routes                   : [==================                      ] 45%Retrieving Routes                   : [===================                     ] 48%Retrieving Routes                   : [====================                    ] 51%Retrieving Routes                   : [=====================                   ] 54%Retrieving Routes                   : [=======================                 ] 58%Retrieving Routes                   : [========================                ] 61%Retrieving Routes                   : [=========================               ] 64%Retrieving Routes                   : [===========================             ] 67%Retrieving Routes                   : [============================            ] 70%Retrieving Routes                   : [=============================           ] 74%Retrieving Routes                   : [==============================          ] 77%Retrieving Routes                   : [================================        ] 80%Retrieving Routes                   : [=================================       ] 83%Retrieving Routes                   : [==================================      ] 87%Retrieving Routes                   : [====================================    ] 90%Retrieving Routes                   : [=====================================   ] 93%Retrieving Routes                   : [======================================  ] 96%Retrieving Routes                   : [========================================] 100%
+Building Index                      : [=                                       ] 3%Building Index                      : [==                                      ] 6%Building Index                      : [===                                     ] 9%Building Index                      : [=====                                   ] 12%Building Index                      : [======                                  ] 16%Building Index                      : [=======                                 ] 19%Building Index                      : [=========                               ] 22%Building Index                      : [==========                              ] 25%Building Index                      : [===========                             ] 29%Building Index                      : [============                            ] 32%Building Index                      : [==============                          ] 35%Building Index                      : [===============                         ] 38%Building Index                      : [================                        ] 41%Building Index                      : [==================                      ] 45%Building Index                      : [===================                     ] 48%Building Index                      : [====================                    ] 51%Building Index                      : [=====================                   ] 54%Building Index                      : [=======================                 ] 58%Building Index                      : [========================                ] 61%Building Index                      : [=========================               ] 64%Building Index                      : [===========================             ] 67%Building Index                      : [============================            ] 70%Building Index                      : [=============================           ] 74%Building Index                      : [==============================          ] 77%Building Index                      : [================================        ] 80%Building Index                      : [=================================       ] 83%Building Index                      : [==================================      ] 87%Building Index                      : [====================================    ] 90%Building Index                      : [=====================================   ] 93%Building Index                      : [======================================  ] 96%Building Index                      : [========================================] 100%2026-05-19 13:00:28,212 home-sjayp-coop-bench:long: Job OK (coop.localhost::d4665640-6167-441c-a9aa-e17a1060a6e9)
+2026-05-19 13:00:28,212 Result is kept for 600 seconds
+2026-05-19 13:07:17,995 Worker 3fd23a9341f044a4a7b907c944b0d0c6 [PID 13231]: warm shut down requested
+2026-05-19 13:07:18,003 Unsubscribing from channel rq:pubsub:3fd23a9341f044a4a7b907c944b0d0c6
+2026-05-19 13:07:22,099 Worker rq:worker:3a7ca93897dc4cd0b5100d58f1f92fc8 started with PID 13467, version 1.15.1
+2026-05-19 13:07:22,099 Subscribing to channel rq:pubsub:3a7ca93897dc4cd0b5100d58f1f92fc8
+2026-05-19 13:07:22,101 *** Listening on home-sjayp-coop-bench:short, home-sjayp-coop-bench:default, home-sjayp-coop-bench:long...
+2026-05-19 13:20:52,254 Cleaning registries for queue: home-sjayp-coop-bench:short
+2026-05-19 13:20:52,259 Cleaning registries for queue: home-sjayp-coop-bench:default
+2026-05-19 13:20:52,265 Cleaning registries for queue: home-sjayp-coop-bench:long
+2026-05-19 13:36:56,467 Worker 3a7ca93897dc4cd0b5100d58f1f92fc8 [PID 13467]: warm shut down requested
+2026-05-19 13:37:00,660 Worker rq:worker:c4b0aa6433d54f05b7a61bc5a5edb512 started with PID 13884, version 1.15.1
+2026-05-19 13:37:00,660 Subscribing to channel rq:pubsub:c4b0aa6433d54f05b7a61bc5a5edb512
+2026-05-19 13:37:00,662 *** Listening on home-sjayp-coop-bench:short, home-sjayp-coop-bench:default, home-sjayp-coop-bench:long...
+2026-05-19 13:37:00,663 Cleaning registries for queue: home-sjayp-coop-bench:short
+2026-05-19 13:37:00,666 Cleaning registries for queue: home-sjayp-coop-bench:default
+2026-05-19 13:37:00,668 Cleaning registries for queue: home-sjayp-coop-bench:long
+2026-05-19 14:04:00,888 Cleaning registries for queue: home-sjayp-coop-bench:short
+2026-05-19 14:04:00,893 Cleaning registries for queue: home-sjayp-coop-bench:default
+2026-05-19 14:04:00,896 Cleaning registries for queue: home-sjayp-coop-bench:long
+2026-05-19 14:31:01,118 Cleaning registries for queue: home-sjayp-coop-bench:short
+2026-05-19 14:31:01,127 Cleaning registries for queue: home-sjayp-coop-bench:default
+2026-05-19 14:31:01,130 Cleaning registries for queue: home-sjayp-coop-bench:long
+2026-05-19 14:58:53,027 Cleaning registries for queue: home-sjayp-coop-bench:short
+2026-05-19 14:58:53,043 Cleaning registries for queue: home-sjayp-coop-bench:default
+2026-05-19 14:58:53,048 Cleaning registries for queue: home-sjayp-coop-bench:long
+2026-05-19 15:05:18,667 Worker c4b0aa6433d54f05b7a61bc5a5edb512 [PID 13884]: warm shut down requested
+2026-05-19 15:09:51,000 Worker rq:worker:0416a226548b43608aae7913508d64b9 started with PID 14186, version 1.15.1
+2026-05-19 15:09:51,001 Subscribing to channel rq:pubsub:0416a226548b43608aae7913508d64b9
+2026-05-19 15:09:51,007 *** Listening on home-sjayp-coop-bench:short, home-sjayp-coop-bench:default, home-sjayp-coop-bench:long...
+2026-05-19 15:13:41,806 Worker 0416a226548b43608aae7913508d64b9 [PID 14186]: warm shut down requested
+2026-05-19 15:14:01,358 Worker rq:worker:e6ec6244421d4a98b54d55cfdb77b802 started with PID 14372, version 1.15.1
+2026-05-19 15:14:01,359 Subscribing to channel rq:pubsub:e6ec6244421d4a98b54d55cfdb77b802
+2026-05-19 15:14:01,360 *** Listening on home-sjayp-coop-bench:short, home-sjayp-coop-bench:default, home-sjayp-coop-bench:long...
+2026-05-19 15:14:01,361 Cleaning registries for queue: home-sjayp-coop-bench:short
+2026-05-19 15:14:01,364 Cleaning registries for queue: home-sjayp-coop-bench:default
+2026-05-19 15:14:01,365 Cleaning registries for queue: home-sjayp-coop-bench:long
+2026-05-19 15:20:21,082 home-sjayp-coop-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.create_contact', kwargs={'user': <User: sjaypeter.sjp@gmail.com>, 'ignore_mandatory': True}, method='frappe.core.doctype.user.user.create_contact', site='coop.localhost', user='Administrator') (coop.localhost::eb5812ce-4508-47c4-abad-80df3c98205f)
+2026-05-19 15:20:23,802 home-sjayp-coop-bench:default: Job OK (coop.localhost::eb5812ce-4508-47c4-abad-80df3c98205f)
+2026-05-19 15:20:23,802 Result is kept for 600 seconds
+2026-05-19 15:20:23,811 home-sjayp-coop-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.update_gravatar', kwargs={'name': 'sjaypeter.sjp@gmail.com'}, method='frappe.core.doctype.user.user.update_gravatar', site='coop.localhost', user='Administrator') (coop.localhost::46789165-eba6-405b-a484-5d663e9d7588)
+2026-05-19 15:20:24,946 home-sjayp-coop-bench:default: Job OK (coop.localhost::46789165-eba6-405b-a484-5d663e9d7588)
+2026-05-19 15:20:24,946 Result is kept for 600 seconds
+2026-05-19 15:21:37,536 home-sjayp-coop-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.create_contact', kwargs={'user': <User: sjaypeter.sjp@gmail.com>, 'ignore_mandatory': True}, method='frappe.core.doctype.user.user.create_contact', site='coop.localhost', user='Administrator') (coop.localhost::03d9a36d-8f84-47e4-b107-64731d508a7c)
+2026-05-19 15:21:38,258 home-sjayp-coop-bench:default: Job OK (coop.localhost::03d9a36d-8f84-47e4-b107-64731d508a7c)
+2026-05-19 15:21:38,258 Result is kept for 600 seconds
+2026-05-19 15:22:09,141 home-sjayp-coop-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.create_contact', kwargs={'user': <User: sjaypeter.sjp@gmail.com>, 'ignore_mandatory': True}, method='frappe.core.doctype.user.user.create_contact', site='coop.localhost', user='Administrator') (coop.localhost::ef0466aa-a652-426f-aeb5-7896b42788b0)
+2026-05-19 15:22:09,972 home-sjayp-coop-bench:default: Job OK (coop.localhost::ef0466aa-a652-426f-aeb5-7896b42788b0)
+2026-05-19 15:22:09,972 Result is kept for 600 seconds
+2026-05-19 15:26:20,300 Worker e6ec6244421d4a98b54d55cfdb77b802 [PID 14372]: warm shut down requested
+2026-05-19 15:26:20,301 Unsubscribing from channel rq:pubsub:e6ec6244421d4a98b54d55cfdb77b802
+2026-05-19 15:26:22,764 Worker rq:worker:27292bc8406f474fa946af9cd30053de started with PID 14838, version 1.15.1
+2026-05-19 15:26:22,764 Subscribing to channel rq:pubsub:27292bc8406f474fa946af9cd30053de
+2026-05-19 15:26:22,765 *** Listening on home-sjayp-coop-bench:short, home-sjayp-coop-bench:default, home-sjayp-coop-bench:long...
+2026-05-19 15:39:52,981 Cleaning registries for queue: home-sjayp-coop-bench:short
+2026-05-19 15:39:53,093 Cleaning registries for queue: home-sjayp-coop-bench:default
+2026-05-19 15:39:53,112 Cleaning registries for queue: home-sjayp-coop-bench:long
+2026-05-19 16:06:53,319 Cleaning registries for queue: home-sjayp-coop-bench:short
+2026-05-19 16:06:53,373 Cleaning registries for queue: home-sjayp-coop-bench:default
+2026-05-19 16:06:53,377 Cleaning registries for queue: home-sjayp-coop-bench:long
+2026-05-19 16:33:53,695 Cleaning registries for queue: home-sjayp-coop-bench:short
+2026-05-19 16:33:53,719 Cleaning registries for queue: home-sjayp-coop-bench:default
+2026-05-19 16:33:53,725 Cleaning registries for queue: home-sjayp-coop-bench:long

@@ -18,3 +18,61 @@
 2026-05-19 12:48:19,929 DEBUG cd /home/sjayp/coop-bench && uv pip install --quiet --upgrade -e /home/sjayp/coop-bench/apps/coop_manager  --python /home/sjayp/coop-bench/env/bin/python
 2026-05-19 12:48:24,162 DEBUG bench build --app coop_manager
 2026-05-19 12:48:24,300 INFO /home/sjayp/.local/bin/bench build --app coop_manager
+2026-05-19 12:58:53,295 INFO /home/sjayp/.local/bin/bench --site coop.localhost install-app coop_manager
+2026-05-19 12:59:09,854 INFO /home/sjayp/.local/bin/bench --site coop.localhost migrate
+2026-05-19 12:59:33,486 INFO /home/sjayp/.local/bin/bench start
+2026-05-19 12:59:33,885 INFO /home/sjayp/.local/bin/bench watch
+2026-05-19 12:59:33,898 INFO /home/sjayp/.local/bin/bench schedule
+2026-05-19 12:59:33,900 INFO /home/sjayp/.local/bin/bench serve --port 8000
+2026-05-19 12:59:33,929 INFO /home/sjayp/.local/bin/bench worker
+2026-05-19 12:59:48,236 INFO /home/sjayp/.local/bin/bench --site coop.localhost install-app coop_manager
+2026-05-19 12:59:55,956 INFO /home/sjayp/.local/bin/bench --site coop.localhost migrate
+2026-05-19 13:02:07,061 INFO /home/sjayp/.local/bin/bench start
+2026-05-19 13:07:20,281 INFO /home/sjayp/.local/bin/bench start
+2026-05-19 13:07:21,205 INFO /home/sjayp/.local/bin/bench schedule
+2026-05-19 13:07:21,210 INFO /home/sjayp/.local/bin/bench worker
+2026-05-19 13:07:21,223 INFO /home/sjayp/.local/bin/bench watch
+2026-05-19 13:07:21,237 INFO /home/sjayp/.local/bin/bench serve --port 8000
+2026-05-19 13:11:47,129 INFO /home/sjayp/.local/bin/bench --site coop.localhost console
+2026-05-19 13:12:16,039 INFO /home/sjayp/.local/bin/bench --site coop.localhost reset-password Administrator
+2026-05-19 13:12:33,510 INFO /home/sjayp/.local/bin/bench --site coop.localhost reset-password Administrator
+2026-05-19 13:13:17,526 INFO /home/sjayp/.local/bin/bench --site coop.localhost console
+2026-05-19 13:19:13,424 INFO /home/sjayp/.local/bin/bench --site coop.localhost console
+2026-05-19 13:20:56,061 INFO /home/sjayp/.local/bin/bench --site coop.localhost console
+2026-05-19 13:22:16,589 INFO /home/sjayp/.local/bin/bench --site coop.localhost console
+2026-05-19 13:28:25,706 INFO /home/sjayp/.local/bin/bench --site coop.localhost set-admin-password Admin1234
+2026-05-19 13:29:23,345 INFO /home/sjayp/.local/bin/bench --site coop.localhost set-admin-password Admin1234
+2026-05-19 13:34:57,382 INFO /home/sjayp/.local/bin/bench drop-site coop.localhost
+2026-05-19 13:35:16,890 INFO /home/sjayp/.local/bin/bench new-site coop.localhost
+2026-05-19 13:36:26,752 INFO /home/sjayp/.local/bin/bench --site coop.localhost install-app coop_manager
+2026-05-19 13:36:59,367 INFO /home/sjayp/.local/bin/bench start
+2026-05-19 13:36:59,891 INFO /home/sjayp/.local/bin/bench watch
+2026-05-19 13:36:59,895 INFO /home/sjayp/.local/bin/bench schedule
+2026-05-19 13:36:59,900 INFO /home/sjayp/.local/bin/bench worker
+2026-05-19 13:36:59,903 INFO /home/sjayp/.local/bin/bench serve --port 8000
+2026-05-19 13:41:56,594 INFO /home/sjayp/.local/bin/bench start
+2026-05-19 15:07:25,293 INFO /home/sjayp/.local/bin/bench new-site coop.localhost
+2026-05-19 15:09:48,966 INFO /home/sjayp/.local/bin/bench start
+2026-05-19 15:09:49,713 INFO /home/sjayp/.local/bin/bench worker
+2026-05-19 15:09:49,714 INFO /home/sjayp/.local/bin/bench schedule
+2026-05-19 15:09:49,729 INFO /home/sjayp/.local/bin/bench watch
+2026-05-19 15:09:49,735 INFO /home/sjayp/.local/bin/bench serve --port 8000
+2026-05-19 15:12:27,274 INFO /home/sjayp/.local/bin/bench --site coop.localhost install-app coop_manager
+2026-05-19 15:12:55,254 INFO /home/sjayp/.local/bin/bench --site coop.localhost list-apps
+2026-05-19 15:13:31,420 INFO /home/sjayp/.local/bin/bench set-config -g developer_mode 1
+2026-05-19 15:13:52,774 INFO /home/sjayp/.local/bin/bench set-config -g developer_mode 1
+2026-05-19 15:13:59,674 INFO /home/sjayp/.local/bin/bench start
+2026-05-19 15:14:00,521 INFO /home/sjayp/.local/bin/bench watch
+2026-05-19 15:14:00,551 INFO /home/sjayp/.local/bin/bench worker
+2026-05-19 15:14:00,610 INFO /home/sjayp/.local/bin/bench serve --port 8000
+2026-05-19 15:14:00,612 INFO /home/sjayp/.local/bin/bench schedule
+2026-05-19 15:17:24,896 INFO /home/sjayp/.local/bin/bench --site coop.localhost set-admin-password Admin1234
+2026-05-19 15:17:31,333 INFO /home/sjayp/.local/bin/bench --site coop.localhost set-admin-password Admin1234
+2026-05-19 15:24:49,288 INFO /home/sjayp/.local/bin/bench --site coop.localhost backup
+2026-05-19 15:25:48,718 INFO /home/sjayp/.local/bin/bench set -g developer_mode true
+2026-05-19 15:26:13,155 INFO /home/sjayp/.local/bin/bench set-config -g developer_mode true
+2026-05-19 15:26:21,755 INFO /home/sjayp/.local/bin/bench start
+2026-05-19 15:26:22,138 INFO /home/sjayp/.local/bin/bench watch
+2026-05-19 15:26:22,155 INFO /home/sjayp/.local/bin/bench serve --port 8000
+2026-05-19 15:26:22,172 INFO /home/sjayp/.local/bin/bench worker
+2026-05-19 15:26:22,200 INFO /home/sjayp/.local/bin/bench schedule
