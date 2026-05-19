@@ -1,0 +1,21 @@
+{
+    "frappe": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 1,
+        "version": "15.107.5"
+    },
+    "coop_manager": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "a06694169cb3af7ea1734151880f5f50ef27e6c4",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 2,
+        "version": "0.0.1"
+    }
+}

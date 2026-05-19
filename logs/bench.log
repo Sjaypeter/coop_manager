@@ -1,0 +1,20 @@
+2026-05-19 12:35:53,997 DEBUG cd coop-bench && uv venv env --seed --python python3
+2026-05-19 12:35:58,671 LOG Getting frappe
+2026-05-19 12:35:58,672 DEBUG cd coop-bench/apps && git clone https://github.com/frappe/frappe.git --branch version-15 --depth 1 --origin upstream
+2026-05-19 12:36:20,743 LOG Installing frappe
+2026-05-19 12:36:20,744 DEBUG cd /home/sjayp/coop-bench && uv pip install --quiet --upgrade -e /home/sjayp/coop-bench/apps/frappe  --python /home/sjayp/coop-bench/env/bin/python
+2026-05-19 12:36:25,957 DEBUG cd /home/sjayp/coop-bench/apps/frappe && yarn install --check-files
+2026-05-19 12:36:41,234 DEBUG cd coop-bench && bench build
+2026-05-19 12:36:41,370 INFO /home/sjayp/.local/bin/bench build
+2026-05-19 12:37:12,470 LOG setting up backups
+2026-05-19 12:37:12,479 LOG backups were set up
+2026-05-19 12:37:12,479 INFO Bench coop-bench initialized
+2026-05-19 12:38:12,338 INFO /home/sjayp/.local/bin/bench new-site coop.localhost
+2026-05-19 12:41:06,318 INFO /home/sjayp/.local/bin/bench new-site coop.localhost
+2026-05-19 12:41:39,298 INFO /home/sjayp/.local/bin/bench new-site coop.localhost
+2026-05-19 12:43:13,637 INFO /home/sjayp/.local/bin/bench new-app coop_manager
+2026-05-19 12:43:13,641 LOG creating new app coop_manager
+2026-05-19 12:48:19,928 LOG Installing coop_manager
+2026-05-19 12:48:19,929 DEBUG cd /home/sjayp/coop-bench && uv pip install --quiet --upgrade -e /home/sjayp/coop-bench/apps/coop_manager  --python /home/sjayp/coop-bench/env/bin/python
+2026-05-19 12:48:24,162 DEBUG bench build --app coop_manager
+2026-05-19 12:48:24,300 INFO /home/sjayp/.local/bin/bench build --app coop_manager
